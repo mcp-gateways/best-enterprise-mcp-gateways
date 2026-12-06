@@ -2,7 +2,7 @@
 
 An enterprise MCP gateway sits between AI agents and the MCP servers they call. It signs callers in, limits which tools each one can use, holds the credentials for the servers behind it, and exports a record of every call. This list compares enterprise MCP gateway solutions that technical teams can run for production AI applications, and checks every product against the same six tests.
 
-> **Disclosure:** maintained by Jimmy Pal, who works at a marketing agency with clients among the companies named here. Products are chosen by the tests below, their order is the maintainer's choice, and every claim links to its source. Corrections are welcome as issues.
+> **Disclosure:** maintained by a team whose clients include some of the companies named here. Products are chosen by the tests below, their order is the maintainers' choice, and every claim links to its source. Corrections are welcome as issues.
 
 It covers products that proxy MCP traffic to other MCP servers, in two sections: commercial products, managed or self-hosted, and open source projects that pass the star and commit test on their own. Some commercial products have open source gateway code, and their License cell names the license. For how a gateway works and how to evaluate one, see the [MCP gateway guide](https://github.com/mcp-gateways/mcp-gateway); for a wider directory of projects, see [awesome-enterprise-mcp](https://github.com/mcp-gateways/awesome-enterprise-mcp).
 
