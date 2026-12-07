@@ -8,16 +8,16 @@ It covers products that proxy MCP traffic to other MCP servers, in two sections:
 
 ## Contents
 
-- [How these were selected](#how-these-were-selected)
-- [Comparison](#comparison)
-- [Commercial](#commercial)
-- [Open source](#open-source)
-- [How to choose](#how-to-choose)
+- [How these enterprise MCP gateways were selected](#how-these-enterprise-mcp-gateways-were-selected)
+- [Enterprise MCP gateway comparison](#enterprise-mcp-gateway-comparison)
+- [Commercial enterprise MCP gateways](#commercial-enterprise-mcp-gateways)
+- [Open-source enterprise MCP gateways](#open-source-enterprise-mcp-gateways)
+- [How to choose an enterprise MCP gateway](#how-to-choose-an-enterprise-mcp-gateway)
 - [What this list leaves out](#what-this-list-leaves-out)
 - [Related guides](#related-guides)
 - [License](#license)
 
-## How these were selected
+## How these enterprise MCP gateways were selected
 
 1. **SSO or OAuth for callers.** The docs describe people or agents signing in to the gateway through an identity provider or an OAuth flow, not only with a shared static key.
 2. **Access per role or per tool.** The docs describe rules that limit callers by role, group, user or key, or that allow or block single tools.
@@ -26,7 +26,7 @@ It covers products that proxy MCP traffic to other MCP servers, in two sections:
 5. **Attestation or in-network deployment.** The vendor publishes a security attestation such as SOC 2 Type II or ISO 27001, or the gateway can run inside the customer's own network.
 6. **Available today.** A commercial product has at least one plan with self-serve sign-up or a published price. An open source project has at least 1,000 GitHub stars and a commit in the last 6 months. A product with both a commercial offering and an open source edition passes if either one does. Features on a sales-led tier still count toward tests 1 to 5, and the entry names the tier. Public betas count and are labeled; Early Access, invite-only, waitlist and local-development-only features do not.
 
-## Comparison
+## Enterprise MCP gateway comparison
 
 | Product | License | Deployment | Caller authentication | Access scope | Upstream credentials | Audit export | Also governs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ It covers products that proxy MCP traffic to other MCP servers, in two sections:
 
 Details reflect each product's documentation in December 2026; confirm current capabilities before choosing.
 
-## Commercial
+## Commercial enterprise MCP gateways
 
 ### Mintive
 
@@ -294,7 +294,7 @@ Workato Enterprise MCP includes an [MCP Gateway that governs servers composed in
 
 Sources: [License](https://www.workato.com/pricing#:~:text=AI%2FMCP%20Gateway), [Deployment](https://docs.workato.com/en/mcp.html#:~:text=MCP%20servers%20are%20hosted%20in%20the%20US%2C%20EU%2C%20and%20APAC%20regions), [Caller authentication](https://docs.workato.com/en/mcp/mcp-gateway.html#authentication), [Access scope](https://docs.workato.com/en/mcp/mcp-gateway.html#end-user-group-tool-level-authorization), [Upstream credentials](https://docs.workato.com/en/mcp/verified-user-access.html#:~:text=The%20system%20stores%20the%20connections%20linked%20to%20user%27s%20profile%20after%20the%20user%20authorizes%20access), [Audit export](https://docs.workato.com/en/mcp/mcp-gateway.html#server-level-logs), [Also governs](https://www.workato.com/pricing#:~:text=AI%2FMCP%20Gateway)
 
-## Open source
+## Open-source enterprise MCP gateways
 
 ### agentgateway
 
@@ -373,7 +373,7 @@ WSO2 API Manager, sold today as the [open-source Choreo API Manager](https://cho
 
 Sources: [License](https://github.com/wso2/product-apim/blob/master/LICENSE), [Deployment](https://apim.docs.choreolabs.com/en/latest/get-started/about-this-release/#:~:text=in%20the%20cloud%2C%20on%2Dpremise%2C%20and%20hybrid%20architectures), [Caller authentication](https://apim.docs.choreolabs.com/en/latest/ai-gateway/ai-gateway-overview/#:~:text=Leverage%20platform%20security%20policies%20including%20OAuth2%2C%20JWT%2C%20and%20mutual%20SSL%20for%20tool%20access), [Access scope](https://apim.docs.choreolabs.com/en/latest/api-security/key-management/third-party-key-managers/configure-asgardeo-connector/#step-1-create-and-assign-scopes-in-the-publisher-portal), [Upstream credentials](https://github.com/wso2/carbon-apimgt/blob/master/components/apimgt/org.wso2.carbon.apimgt.impl/src/main/resources/gatewayFeatureCatalog/synapse-gateway-feature-catalog.json#L3-L71), [Audit export](https://apim.docs.choreolabs.com/en/latest/monitoring/api-analytics/on-prem/elk-installation-guide/#analytics-data-flow), [Also governs](https://apim.docs.choreolabs.com/en/latest/get-started/overview/#design-create-apis)
 
-## How to choose
+## How to choose an enterprise MCP gateway
 
 | If you need | Consider |
 | --- | --- |
@@ -399,6 +399,9 @@ Sources: [License](https://github.com/wso2/product-apim/blob/master/LICENSE), [D
 ## Related guides
 
 - [What is an MCP gateway?](https://github.com/mcp-gateways/mcp-gateway)
+- [MCP security: risks and controls](https://github.com/mcp-gateways/mcp-security)
+- [How MCP authorization works](https://github.com/mcp-gateways/mcp-authorization)
+- [MCP audit logging: what to record for each tool call](https://github.com/mcp-gateways/mcp-audit-logging)
 - [Awesome Enterprise MCP](https://github.com/mcp-gateways/awesome-enterprise-mcp)
 - [Best Enterprise Agent Gateways](https://github.com/mcp-gateways/best-enterprise-agent-gateways)
 - [Best Managed MCP Platforms](https://github.com/mcp-gateways/best-managed-mcp-platforms)
